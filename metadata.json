@@ -1,0 +1,6 @@
+{
+  "name": "Pizza in Corso",
+  "description": "Ordinazione asporto, lievitazione 72 ore, storia, ASMR soundboard e social kit interattivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
